@@ -18,7 +18,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 mb-10">
           <div>
             <img
-              src="/assets/uploads/ZENO-LOGO-1-3.png"
+              src="/assets/uploads/ZENO_LOGO_transparent-1.png"
               alt="Zenzo Healthcare"
               className="h-10 w-auto mb-3 brightness-0 invert"
             />

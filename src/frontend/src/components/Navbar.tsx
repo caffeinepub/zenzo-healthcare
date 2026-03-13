@@ -36,7 +36,7 @@ export default function Navbar() {
           className="flex items-center gap-2"
         >
           <img
-            src="/assets/uploads/ZENO-LOGO-1-3.png"
+            src="/assets/uploads/ZENO_LOGO_transparent-1.png"
             alt="Zenzo Healthcare"
             className="h-10 w-auto"
           />
